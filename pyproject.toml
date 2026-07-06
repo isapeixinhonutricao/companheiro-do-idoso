@@ -1,0 +1,11 @@
+[project]
+name = "companheiro-do-idoso"
+version = "0.1.0"
+description = "Companheiro virtual para idosos"
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk[mcp]>=2.3.0",
+]
+
+[tool.google-adk]
+agents_module = "companheiro_idoso"
